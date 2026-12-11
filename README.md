@@ -8,6 +8,12 @@ Claude Code 스킬 모음. 한 스킬 = `skills/<이름>/SKILL.md` 한 폴더.
 | --- | --- |
 | [proj-start](skills/proj-start/SKILL.md) | 새 프로젝트 폴더 생성 — `docs/projects/<이름>/` + README 초안(OKF frontmatter) + 프로젝트 목록 등재 + 델타 저널 기록 |
 
+## 키트
+
+| 키트 | 설명 |
+| --- | --- |
+| [consulting](kits/consulting/README.md) | 컨설팅·영업·마케팅 환경용 오버레이 — 개발 용어 숨기기 + "세션 종료" 한 마디로 저장·공유 |
+
 ## 설치
 
 스킬 폴더를 자기 워크스페이스의 `.claude/skills/`(또는 전역 `~/.claude/skills/`)에 복사한다.
