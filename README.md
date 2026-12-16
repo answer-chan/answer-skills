@@ -16,12 +16,33 @@ Claude Code 스킬 모음. 한 스킬 = `skills/<이름>/SKILL.md` 한 폴더.
 
 ## 설치
 
-스킬 폴더를 자기 워크스페이스의 `.claude/skills/`(또는 전역 `~/.claude/skills/`)에 복사한다.
+### 플러그인으로 설치 (권장)
+
+Claude Code에서 아래 한 줄을 실행한다. 레포가 업데이트되면 `/plugin update`로 따라간다.
+
+```
+/plugin install answer-skills --marketplace answer-chan/answer-skills
+```
+
+Claude Code 2.1.275보다 낮은 버전에서는 두 단계로 나눠 설치한다.
+
+```
+/plugin marketplace add answer-chan/answer-skills
+/plugin install answer-skills@answer-skills
+```
+
+플러그인으로 설치한 스킬은 `/answer-skills:proj-start`처럼 플러그인 이름이 앞에 붙는다.
+
+### 폴더를 직접 복사
+
+플러그인을 쓰지 않으면 스킬 폴더를 워크스페이스의 `.claude/skills/`에 복사한다. 스킬이 워크스페이스 기준 경로(`docs/projects/` 등)를 쓰므로 전역 `~/.claude/skills/`보다 워크스페이스 단위 설치가 맞다.
 
 ```bash
 git clone https://github.com/answer-chan/answer-skills.git
 cp -r answer-skills/skills/proj-start <워크스페이스>/.claude/skills/
 ```
+
+키트(`kits/`)는 플러그인에 들어가지 않는다. 워크스페이스의 기존 파일을 고치는 방식이라 각 키트 README의 적용 방법을 따른다.
 
 ## 전제
 
