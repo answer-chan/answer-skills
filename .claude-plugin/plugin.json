@@ -1,0 +1,6 @@
+{
+  "name": "answer-skills",
+  "description": "answer 워크스페이스용 Claude Code 스킬 모음",
+  "author": { "name": "answer-chan" },
+  "repository": "https://github.com/answer-chan/answer-skills"
+}

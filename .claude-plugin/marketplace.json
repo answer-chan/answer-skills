@@ -1,0 +1,11 @@
+{
+  "name": "answer-skills",
+  "owner": { "name": "answer-chan" },
+  "plugins": [
+    {
+      "name": "answer-skills",
+      "source": "./",
+      "description": "answer 워크스페이스용 Claude Code 스킬 모음 (proj-start 등)"
+    }
+  ]
+}
